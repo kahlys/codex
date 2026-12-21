@@ -24,9 +24,9 @@ use gpui::{
     prelude::*, rgb,
 };
 
-use crate::library::{
-    BookDetails, CatalogueResults, EpubMetadata, clean_epub, collect_epubs, is_cleaned, read_epub,
-    search_books, write_metadata,
+use elibrary_bnf::{CatalogueResults, clean_epub, search_books};
+use elibrary_epub::{
+    BookDetails, EpubMetadata, collect_epubs, is_cleaned, read_epub, write_metadata,
 };
 use crate::ui::{list, theme};
 

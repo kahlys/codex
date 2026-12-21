@@ -36,7 +36,7 @@ use std::time::Duration;
 
 use roxmltree::Document;
 
-use super::epub::{BookDetails, EpubMetadata, read_epub, write_metadata};
+use elibrary_epub::{BookDetails, EpubMetadata, read_epub, write_metadata};
 
 /// BnF SRU endpoint. The schema is chosen per request (see the module comment).
 const ENDPOINT: &str = "https://catalogue.bnf.fr/api/SRU";

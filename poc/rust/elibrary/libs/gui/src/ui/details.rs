@@ -11,7 +11,8 @@ use gpui::{
 };
 
 use crate::app::{DetailsState, EpubBrowser, LookupState, SaveState};
-use crate::library::{BookDetails, CatalogueResults};
+use elibrary_bnf::CatalogueResults;
+use elibrary_epub::BookDetails;
 use crate::ui::components::detail_section;
 use crate::ui::theme;
 

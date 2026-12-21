@@ -1,0 +1,10 @@
+[package]
+name = "elibrary-bnf"
+description = "Search the BnF catalogue and clean an EPUB with the result"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+elibrary-epub.workspace = true
+roxmltree.workspace = true
+ureq.workspace = true

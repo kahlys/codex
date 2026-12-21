@@ -1,0 +1,10 @@
+[package]
+name = "elibrary-gui"
+description = "The GPUI view of the EPUB browser: state, handlers and interface"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+elibrary-bnf.workspace = true
+elibrary-epub.workspace = true
+gpui.workspace = true

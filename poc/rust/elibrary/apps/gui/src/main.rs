@@ -89,17 +89,13 @@
 //! marker entry in its metadata, so the list can put a green check next to the
 //! books it has already cleaned — including ones cleaned in an earlier session.
 
-mod app;
-mod library;
-mod ui;
-
 // `prelude::*` brings in the traits whose methods are used below; `AppContext`
 // (which provides `cx.new`) is one of them.
 use gpui::{
     App, Application, Bounds, TitlebarOptions, WindowBounds, WindowOptions, prelude::*, px, size,
 };
 
-use app::EpubBrowser;
+use elibrary_gui::app::EpubBrowser;
 
 /// Entry point. `Application::new()` prepares platforms (windowing, GPU,
 /// clipboard, fonts...); `.run` blocks on the event loop for the app's lifetime.
