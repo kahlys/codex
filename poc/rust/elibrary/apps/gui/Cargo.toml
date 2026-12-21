@@ -1,0 +1,13 @@
+[package]
+name = "elibrary-gui-app"
+description = "GUI executable of the EPUB browser"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "elibrary"
+path = "src/main.rs"
+
+[dependencies]
+elibrary-gui.workspace = true
+gpui.workspace = true

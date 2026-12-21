@@ -1,0 +1,9 @@
+[package]
+name = "elibrary-epub"
+description = "Read and write the metadata stored inside EPUB files"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+roxmltree.workspace = true
+zip.workspace = true

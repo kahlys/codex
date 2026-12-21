@@ -1,0 +1,13 @@
+[package]
+name = "elibrary-cli"
+description = "Command-line executable: clean every EPUB in a folder"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "elibrary-cli"
+path = "src/main.rs"
+
+[dependencies]
+elibrary-bnf.workspace = true
+elibrary-epub.workspace = true
