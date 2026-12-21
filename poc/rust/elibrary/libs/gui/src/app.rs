@@ -737,3 +737,9 @@ impl Render for EpubBrowser {
             .child(list::render(self, cx))
     }
 }
+
+impl Default for EpubBrowser {
+    fn default() -> Self {
+        Self::new()
+    }
+}
