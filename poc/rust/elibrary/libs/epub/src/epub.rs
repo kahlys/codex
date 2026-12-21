@@ -814,7 +814,9 @@ mod tests {
     /// They are only ever read: every test works on a copy, so the folder keeps
     /// the original metadata that makes it worth testing against.
     fn golden_books() -> Vec<PathBuf> {
-        let folder = Path::new(env!("CARGO_MANIFEST_DIR")).join("epub");
+        // The golden books live in the `epub/` folder at the root of the
+        // workspace, two levels above this crate.
+        let folder = Path::new(env!("CARGO_MANIFEST_DIR")).join("../..").join("epub");
         let mut books: Vec<PathBuf> = std::fs::read_dir(folder)
             .map(|entries| {
                 entries
